@@ -1,0 +1,14 @@
+iri: d1920dbb-d695-4e0a-bcd4-9623b0d15b85
+projectIri: d1920dbb-d695-4e0a-bcd4-9623b0d15b85
+types:
+  - http://dataspecer.com/resources/local/package
+userMetadata:
+  label: {}
+  description: {}
+metadata:
+  creationDate: 2026-03-14T11:12:25.303Z
+  modificationDate: 2026-03-14T11:12:50.429Z
+_version: 1
+_exportVersion: 2
+_exportedAt: 2026-03-14T11:12:55.086Z
+_exportedBy: http://localhost:3100
